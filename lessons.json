@@ -1,0 +1,2675 @@
+[
+  {
+    "id": "en3",
+    "student": "archive-1",
+    "subject": "en",
+    "title": "動物與棲息地",
+    "date": "2027-01-06",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "camels",
+        "prompt": "駱駝（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "cam·els"
+      },
+      {
+        "id": "q-02",
+        "answer": "eagles",
+        "prompt": "老鷹（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "ea·gles"
+      },
+      {
+        "id": "q-03",
+        "answer": "deer",
+        "prompt": "鹿",
+        "group": "第三單元：動物與棲地",
+        "detail": "deer"
+      },
+      {
+        "id": "q-04",
+        "answer": "insects",
+        "prompt": "昆蟲（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "in·sects"
+      },
+      {
+        "id": "q-05",
+        "answer": "orang-utans",
+        "prompt": "紅毛猩猩（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "o·rang-u·tans"
+      },
+      {
+        "id": "q-06",
+        "answer": "flamingoes",
+        "prompt": "紅鶴（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "fla·min·goes"
+      },
+      {
+        "id": "q-07",
+        "answer": "pelicans",
+        "prompt": "鵜鶘（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "pel·i·cans"
+      },
+      {
+        "id": "q-08",
+        "answer": "sharks",
+        "prompt": "鯊魚（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "sharks"
+      },
+      {
+        "id": "q-09",
+        "answer": "whales",
+        "prompt": "鯨（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "whales"
+      },
+      {
+        "id": "q-10",
+        "answer": "dolphins",
+        "prompt": "海豚（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "dol·phins"
+      },
+      {
+        "id": "q-11",
+        "answer": "octopus",
+        "prompt": "章魚",
+        "group": "第三單元：動物與棲地",
+        "detail": "oc·to·pus"
+      },
+      {
+        "id": "q-12",
+        "answer": "deserts",
+        "prompt": "沙漠（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "des·erts"
+      },
+      {
+        "id": "q-13",
+        "answer": "mountains",
+        "prompt": "山岳（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "moun·tains"
+      },
+      {
+        "id": "q-14",
+        "answer": "rainforests",
+        "prompt": "熱帶雨林（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "rain·for·ests"
+      },
+      {
+        "id": "q-15",
+        "answer": "rivers",
+        "prompt": "河流（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "riv·ers"
+      },
+      {
+        "id": "q-16",
+        "answer": "lakes",
+        "prompt": "湖（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "lakes"
+      },
+      {
+        "id": "q-17",
+        "answer": "seas",
+        "prompt": "海域（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "seas"
+      },
+      {
+        "id": "q-18",
+        "answer": "oceans",
+        "prompt": "大洋（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "o·ceans"
+      },
+      {
+        "id": "q-19",
+        "answer": "North Pole",
+        "prompt": "北極",
+        "group": "閱讀：兩極動物",
+        "detail": "North Pole"
+      },
+      {
+        "id": "q-20",
+        "answer": "South Pole",
+        "prompt": "南極",
+        "group": "閱讀：兩極動物",
+        "detail": "South Pole"
+      },
+      {
+        "id": "q-21",
+        "answer": "polar bears",
+        "prompt": "北極熊（複數）",
+        "group": "閱讀：兩極動物",
+        "detail": "po·lar bears"
+      },
+      {
+        "id": "q-22",
+        "answer": "penguins",
+        "prompt": "企鵝（複數）",
+        "group": "閱讀：兩極動物",
+        "detail": "pen·guins"
+      },
+      {
+        "id": "q-23",
+        "answer": "cub",
+        "prompt": "年幼的獸類",
+        "group": "閱讀：兩極動物",
+        "detail": "cub"
+      },
+      {
+        "id": "q-24",
+        "answer": "den",
+        "prompt": "野獸居住的洞穴",
+        "group": "閱讀：兩極動物",
+        "detail": "den"
+      },
+      {
+        "id": "q-25",
+        "answer": "snow storms",
+        "prompt": "強風伴隨大雪的天氣（複數）",
+        "group": "閱讀：兩極動物",
+        "detail": "snow storms"
+      },
+      {
+        "id": "q-26",
+        "answer": "snow",
+        "prompt": "雪",
+        "group": "閱讀：兩極動物",
+        "detail": "snow"
+      },
+      {
+        "id": "q-27",
+        "answer": "ice",
+        "prompt": "冰",
+        "group": "閱讀：兩極動物",
+        "detail": "ice"
+      },
+      {
+        "id": "q-28",
+        "answer": "Earth",
+        "prompt": "地球",
+        "group": "閱讀：兩極動物",
+        "detail": "Earth"
+      },
+      {
+        "id": "q-29",
+        "answer": "riding",
+        "prompt": "正在騎乘",
+        "group": "拼字：去e加ing",
+        "detail": "rid·ing"
+      },
+      {
+        "id": "q-30",
+        "answer": "biting",
+        "prompt": "正在咬",
+        "group": "拼字：去e加ing",
+        "detail": "bit·ing"
+      },
+      {
+        "id": "q-31",
+        "answer": "writing",
+        "prompt": "正在書寫",
+        "group": "拼字：去e加ing",
+        "detail": "writ·ing"
+      },
+      {
+        "id": "q-32",
+        "answer": "chasing",
+        "prompt": "正在追逐",
+        "group": "拼字：去e加ing",
+        "detail": "chas·ing"
+      },
+      {
+        "id": "q-33",
+        "answer": "living",
+        "prompt": "正在生活或居住",
+        "group": "拼字：去e加ing",
+        "detail": "liv·ing"
+      },
+      {
+        "id": "q-34",
+        "answer": "giving",
+        "prompt": "正在給予",
+        "group": "拼字：去e加ing",
+        "detail": "giv·ing"
+      },
+      {
+        "id": "q-35",
+        "answer": "loving",
+        "prompt": "正在喜愛",
+        "group": "拼字：去e加ing",
+        "detail": "lov·ing"
+      },
+      {
+        "id": "q-36",
+        "answer": "having",
+        "prompt": "正在擁有或進行",
+        "group": "拼字：去e加ing",
+        "detail": "hav·ing"
+      },
+      {
+        "id": "q-37",
+        "answer": "making",
+        "prompt": "正在做或製作",
+        "group": "拼字：去e加ing",
+        "detail": "mak·ing"
+      },
+      {
+        "id": "q-38",
+        "answer": "saving",
+        "prompt": "正在救助或節省",
+        "group": "拼字：去e加ing",
+        "detail": "sav·ing"
+      },
+      {
+        "id": "q-39",
+        "answer": "shaking",
+        "prompt": "正在搖晃",
+        "group": "拼字：去e加ing",
+        "detail": "shak·ing"
+      },
+      {
+        "id": "q-40",
+        "answer": "diving",
+        "prompt": "正在潛入水中",
+        "group": "拼字：去e加ing",
+        "detail": "div·ing"
+      },
+      {
+        "id": "q-41",
+        "answer": "rising",
+        "prompt": "正在升高",
+        "group": "拼字：去e加ing",
+        "detail": "ris·ing"
+      },
+      {
+        "id": "q-42",
+        "answer": "hating",
+        "prompt": "正在厭惡",
+        "group": "拼字：去e加ing",
+        "detail": "hat·ing"
+      },
+      {
+        "id": "q-43",
+        "answer": "hoping",
+        "prompt": "正在盼望",
+        "group": "拼字：去e加ing",
+        "detail": "hop·ing"
+      },
+      {
+        "id": "q-44",
+        "answer": "waving",
+        "prompt": "正在揮動",
+        "group": "拼字：去e加ing",
+        "detail": "wav·ing"
+      },
+      {
+        "id": "q-45",
+        "answer": "shining",
+        "prompt": "正在發亮",
+        "group": "拼字：去e加ing",
+        "detail": "shin·ing"
+      },
+      {
+        "id": "q-46",
+        "answer": "driving",
+        "prompt": "正在開車",
+        "group": "拼字：去e加ing",
+        "detail": "driv·ing"
+      },
+      {
+        "id": "q-47",
+        "answer": "town",
+        "prompt": "市鎮",
+        "group": "故事：第一章",
+        "detail": "town"
+      },
+      {
+        "id": "q-48",
+        "answer": "rats",
+        "prompt": "鼠類（複數）",
+        "group": "故事：第一章",
+        "detail": "rats"
+      },
+      {
+        "id": "q-49",
+        "answer": "everywhere",
+        "prompt": "每一處",
+        "group": "故事：第一章",
+        "detail": "ev·ery·where"
+      },
+      {
+        "id": "q-50",
+        "answer": "street",
+        "prompt": "街",
+        "group": "故事：第一章",
+        "detail": "street"
+      },
+      {
+        "id": "q-51",
+        "answer": "roof",
+        "prompt": "房屋最上面的覆蓋部分",
+        "group": "故事：第一章",
+        "detail": "roof"
+      },
+      {
+        "id": "q-52",
+        "answer": "kitchen",
+        "prompt": "煮食的房間",
+        "group": "故事：第一章",
+        "detail": "kit·chen"
+      },
+      {
+        "id": "q-53",
+        "answer": "spoons",
+        "prompt": "匙羹（複數）",
+        "group": "故事：第一章",
+        "detail": "spoons"
+      },
+      {
+        "id": "q-54",
+        "answer": "scampered",
+        "prompt": "曾急急地跑動",
+        "group": "故事：第一章",
+        "detail": "scamp·ered"
+      },
+      {
+        "id": "q-55",
+        "answer": "upstairs",
+        "prompt": "在較高的樓層",
+        "group": "故事：第一章",
+        "detail": "up·stairs"
+      },
+      {
+        "id": "q-56",
+        "answer": "pillows",
+        "prompt": "睡覺時承托頭部的用品（複數）",
+        "group": "故事：第一章",
+        "detail": "pil·lows"
+      },
+      {
+        "id": "q-57",
+        "answer": "crept",
+        "prompt": "曾悄悄地移動",
+        "group": "故事：第一章",
+        "detail": "cr·ept"
+      },
+      {
+        "id": "q-58",
+        "answer": "blankets",
+        "prompt": "保暖用的毯子（複數）",
+        "group": "故事：第一章",
+        "detail": "blan·kets"
+      },
+      {
+        "id": "q-59",
+        "answer": "nibbled",
+        "prompt": "曾一小口一小口地咬",
+        "group": "故事：第一章",
+        "detail": "nib·bled"
+      },
+      {
+        "id": "q-60",
+        "answer": "toes",
+        "prompt": "腳上的趾頭（複數）",
+        "group": "故事：第一章",
+        "detail": "toes"
+      }
+    ]
+  },
+  {
+    "id": "zh3",
+    "student": "archive-1",
+    "subject": "zh",
+    "title": "中文詞語默寫",
+    "date": "2026-12-14",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "隨着",
+        "prompt": "伴同某件事的發展而變化。",
+        "group": "課文",
+        "detail": "留意首字的左耳旁及走之底，末字下方有目。"
+      },
+      {
+        "id": "q-02",
+        "answer": "回答",
+        "prompt": "對別人的提問作出回應。",
+        "group": "課文",
+        "detail": "第一字有內外兩個口，第二字上方是竹字頭。"
+      },
+      {
+        "id": "q-03",
+        "answer": "駛出",
+        "prompt": "車船由裏面開到外面。",
+        "group": "課文",
+        "detail": "首字用馬字旁，不要寫成人字旁。"
+      },
+      {
+        "id": "q-04",
+        "answer": "珍稀",
+        "prompt": "寶貴而且很少見。",
+        "group": "課文",
+        "detail": "兩字左旁分別是王和禾。"
+      },
+      {
+        "id": "q-05",
+        "answer": "驚歎",
+        "prompt": "因為奇妙的事物而發出讚美的聲音。",
+        "group": "課文",
+        "detail": "首字下面有馬，末字右邊有欠。"
+      },
+      {
+        "id": "q-06",
+        "answer": "一定要",
+        "prompt": "表示必須做到，不能不做。",
+        "group": "課文",
+        "detail": "中間字有寶蓋頭，末字下面是女。"
+      },
+      {
+        "id": "q-07",
+        "answer": "望向",
+        "prompt": "把視線移到某個方向。",
+        "group": "課文",
+        "detail": "首字下方是王，末字裏面有口。"
+      },
+      {
+        "id": "q-08",
+        "answer": "就會從",
+        "prompt": "表示接着將由某個起點開始的三字連接語。",
+        "group": "課文",
+        "detail": "依次留意京、上方的人，以及雙人旁。"
+      },
+      {
+        "id": "q-09",
+        "answer": "球狀",
+        "prompt": "外形像皮球那樣立體而圓。",
+        "group": "課文",
+        "detail": "首字左邊是王，末字右邊是犬。"
+      },
+      {
+        "id": "q-10",
+        "answer": "香港",
+        "prompt": "維多利亞港所在的城市。",
+        "group": "課文",
+        "detail": "首字上禾下日，末字左邊有三點水。"
+      },
+      {
+        "id": "q-11",
+        "answer": "園丁",
+        "prompt": "負責照料和修剪花草的人。",
+        "group": "課文",
+        "detail": "首字外面全包圍，裏面是袁，不是員。"
+      },
+      {
+        "id": "q-12",
+        "answer": "消失",
+        "prompt": "原本看得到，後來不見了。",
+        "group": "課文",
+        "detail": "首字有三點水，末字不是夫。"
+      },
+      {
+        "id": "q-13",
+        "answer": "腦袋",
+        "prompt": "頭部的口語稱呼。",
+        "group": "課文",
+        "detail": "第一字左邊是月，第二字下方是衣。"
+      },
+      {
+        "id": "q-14",
+        "answer": "世界",
+        "prompt": "所有地方及人類生活的整體。",
+        "group": "課文",
+        "detail": "末字上方有田，下方有介。"
+      },
+      {
+        "id": "q-15",
+        "answer": "豔麗",
+        "prompt": "色彩鮮明，十分好看。",
+        "group": "課文",
+        "detail": "首字左邊是豐，右邊是盍，末字下方有鹿。"
+      },
+      {
+        "id": "q-16",
+        "answer": "游過",
+        "prompt": "在水中移動，經過某個地方。",
+        "group": "課文",
+        "detail": "水中活動用三點水，末字有走之底。"
+      },
+      {
+        "id": "q-17",
+        "answer": "帶回",
+        "prompt": "把東西拿到原來的地方。",
+        "group": "課文",
+        "detail": "首字下方是巾，末字有大小兩個口。"
+      },
+      {
+        "id": "q-18",
+        "answer": "艘",
+        "prompt": "用來計算船隻的量詞。",
+        "group": "課文",
+        "detail": "左邊是舟，右邊的叟下方有又。"
+      },
+      {
+        "id": "q-19",
+        "answer": "不約而同",
+        "prompt": "沒有商量，大家竟做了相同的事。",
+        "group": "課文",
+        "detail": "第二字有糹旁；四字依次寫，不可漏掉第三字。"
+      },
+      {
+        "id": "q-20",
+        "answer": "卻",
+        "prompt": "用來表示轉折，意思接近可是。",
+        "group": "課文",
+        "detail": "右邊是單耳旁卩；左邊不是去。"
+      },
+      {
+        "id": "q-21",
+        "answer": "珊瑚",
+        "prompt": "海中由小動物形成、可呈枝狀的生物群體。",
+        "group": "課文",
+        "detail": "兩字都有王字旁，右邊分別是冊和胡。"
+      },
+      {
+        "id": "q-22",
+        "answer": "一羣",
+        "prompt": "許多個體聚在一起的數量說法。",
+        "group": "課文",
+        "detail": "末字上君下羊，留意上下結構。"
+      },
+      {
+        "id": "q-23",
+        "answer": "惹來",
+        "prompt": "招致某種反應或結果。",
+        "group": "課文",
+        "detail": "首字上若下心，末字不是米。"
+      },
+      {
+        "id": "q-24",
+        "answer": "碼頭",
+        "prompt": "讓船停泊及乘客上落的地方。",
+        "group": "課文",
+        "detail": "第一字左石右馬，第二字右邊有頁。"
+      },
+      {
+        "id": "q-25",
+        "answer": "忽然",
+        "prompt": "事情在沒有預料時很快發生。",
+        "group": "課文",
+        "detail": "首字下心，末字下方有四點。"
+      },
+      {
+        "id": "q-26",
+        "answer": "製成",
+        "prompt": "把材料加工，做出物品。",
+        "group": "課文",
+        "detail": "首字上制下衣，末字不要多寫土旁。"
+      },
+      {
+        "id": "q-27",
+        "answer": "體諒",
+        "prompt": "理解別人的困難，不苛責對方。",
+        "group": "背默",
+        "detail": "第一字用骨字旁，第二字用言字旁。"
+      },
+      {
+        "id": "q-28",
+        "answer": "關懷",
+        "prompt": "把別人的需要放在心上並照顧。",
+        "group": "背默",
+        "detail": "首字外面是門，末字左邊是豎心旁。"
+      },
+      {
+        "id": "q-29",
+        "answer": "語重心長",
+        "prompt": "說話誠懇，含有深切的勸勉。",
+        "group": "背默",
+        "detail": "四個字；首字言旁，第三字只有四筆。"
+      },
+      {
+        "id": "q-30",
+        "answer": "感激",
+        "prompt": "受到幫助後深深地感謝。",
+        "group": "背默",
+        "detail": "首字下心，末字左邊有三點水。"
+      },
+      {
+        "id": "q-31",
+        "answer": "愛護",
+        "prompt": "珍惜並保護人或事物。",
+        "group": "背默",
+        "detail": "首字中間有心，末字用言字旁。"
+      },
+      {
+        "id": "q-32",
+        "answer": "分享",
+        "prompt": "把自己的東西或快樂分給別人。",
+        "group": "背默",
+        "detail": "第一字下面是刀，第二字下面是子。"
+      },
+      {
+        "id": "q-33",
+        "answer": "志同道合",
+        "prompt": "有相同的理想和目標。",
+        "group": "背默",
+        "detail": "首字上士下心，第三字有走之底。"
+      },
+      {
+        "id": "q-34",
+        "answer": "扶持",
+        "prompt": "在別人有困難時幫助和支持。",
+        "group": "背默",
+        "detail": "兩字都有提手旁，右邊分別是夫和寺。"
+      },
+      {
+        "id": "q-35",
+        "answer": "關心",
+        "prompt": "留意別人的情況，願意照顧。",
+        "group": "背默",
+        "detail": "首字外面是門，末字留意臥鉤和三點。"
+      },
+      {
+        "id": "q-36",
+        "answer": "友愛",
+        "prompt": "朋友間彼此親近、互相愛惜。",
+        "group": "背默",
+        "detail": "首字下面有又，末字中間有心。"
+      }
+    ]
+  },
+  {
+    "id": "math1",
+    "student": "archive-2",
+    "subject": "math",
+    "title": "20 以內加減法",
+    "date": "2026-12-13",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "7",
+        "prompt": "3 + 4 = ？",
+        "group": "加減法",
+        "detail": "把3和4合起來，共有7。",
+        "choices": [
+          "8",
+          "6",
+          "7"
+        ],
+        "speech": "三加四等於多少？"
+      },
+      {
+        "id": "q-02",
+        "answer": "10",
+        "prompt": "8 + 2 = ？",
+        "group": "加減法",
+        "detail": "把8和2合起來，共有10。",
+        "choices": [
+          "9",
+          "10",
+          "11"
+        ],
+        "speech": "八加二等於多少？"
+      },
+      {
+        "id": "q-03",
+        "answer": "11",
+        "prompt": "6 + 5 = ？",
+        "group": "加減法",
+        "detail": "把6和5合起來，共有11。",
+        "choices": [
+          "11",
+          "12",
+          "10"
+        ],
+        "speech": "六加五等於多少？"
+      },
+      {
+        "id": "q-04",
+        "answer": "16",
+        "prompt": "9 + 7 = ？",
+        "group": "加減法",
+        "detail": "把9和7合起來，共有16。",
+        "choices": [
+          "17",
+          "15",
+          "16"
+        ],
+        "speech": "九加七等於多少？"
+      },
+      {
+        "id": "q-05",
+        "answer": "20",
+        "prompt": "12 + 8 = ？",
+        "group": "加減法",
+        "detail": "把12和8合起來，共有20。",
+        "choices": [
+          "19",
+          "20",
+          "21"
+        ],
+        "speech": "十二加八等於多少？"
+      },
+      {
+        "id": "q-06",
+        "answer": "7",
+        "prompt": "10 − 3 = ？",
+        "group": "加減法",
+        "detail": "由10拿走3，還有7。",
+        "choices": [
+          "7",
+          "8",
+          "6"
+        ],
+        "speech": "十減三等於多少？"
+      },
+      {
+        "id": "q-07",
+        "answer": "9",
+        "prompt": "15 − 6 = ？",
+        "group": "加減法",
+        "detail": "由15拿走6，還有9。",
+        "choices": [
+          "10",
+          "8",
+          "9"
+        ],
+        "speech": "十五減六等於多少？"
+      },
+      {
+        "id": "q-08",
+        "answer": "9",
+        "prompt": "18 − 9 = ？",
+        "group": "加減法",
+        "detail": "由18拿走9，還有9。",
+        "choices": [
+          "8",
+          "9",
+          "10"
+        ],
+        "speech": "十八減九等於多少？"
+      },
+      {
+        "id": "q-09",
+        "answer": "10",
+        "prompt": "14 − 4 = ？",
+        "group": "加減法",
+        "detail": "由14拿走4，還有10。",
+        "choices": [
+          "10",
+          "11",
+          "9"
+        ],
+        "speech": "十四減四等於多少？"
+      },
+      {
+        "id": "q-10",
+        "answer": "13",
+        "prompt": "20 − 7 = ？",
+        "group": "加減法",
+        "detail": "由20拿走7，還有13。",
+        "choices": [
+          "14",
+          "12",
+          "13"
+        ],
+        "speech": "二十減七等於多少？"
+      }
+    ]
+  },
+  {
+    "id": "pu3",
+    "student": "archive-1",
+    "subject": "pu",
+    "title": "生活拼音",
+    "date": "2026-12-12",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "xué xiào",
+        "prompt": "學校",
+        "group": "看字選拼音",
+        "detail": "學讀第二聲，聲音上揚；校讀第四聲，聲音下降。",
+        "choices": [
+          "xuě xiào",
+          "xué xiāo",
+          "xué xiào"
+        ]
+      },
+      {
+        "id": "q-02",
+        "answer": "tú shū",
+        "prompt": "圖書",
+        "group": "看字選拼音",
+        "detail": "圖讀第二聲，書讀第一聲；先上揚，再平讀。",
+        "choices": [
+          "tú shǔ",
+          "tú shū",
+          "tǔ shū"
+        ]
+      },
+      {
+        "id": "q-03",
+        "answer": "hé liú",
+        "prompt": "河流",
+        "group": "看字選拼音",
+        "detail": "河和流都讀第二聲，兩個音節都上揚。",
+        "choices": [
+          "hé liú",
+          "hè liú",
+          "hé liù"
+        ]
+      },
+      {
+        "id": "q-04",
+        "answer": "sēn lín",
+        "prompt": "森林",
+        "group": "看字選拼音",
+        "detail": "森讀第一聲，林讀第二聲；先平後升。",
+        "choices": [
+          "sén lín",
+          "sēn lìn",
+          "sēn lín"
+        ]
+      },
+      {
+        "id": "q-05",
+        "answer": "hǎi yáng",
+        "prompt": "海洋",
+        "group": "看字選拼音",
+        "detail": "海是第三聲，洋是第二聲。連讀時，海通常只讀第三聲的低降部分。",
+        "choices": [
+          "hǎi yàng",
+          "hǎi yáng",
+          "hài yáng"
+        ]
+      },
+      {
+        "id": "q-06",
+        "answer": "dòng wù",
+        "prompt": "動物",
+        "group": "看字選拼音",
+        "detail": "動和物都讀第四聲，兩個音節都下降。",
+        "choices": [
+          "dòng wù",
+          "dōng wù",
+          "dòng wú"
+        ]
+      },
+      {
+        "id": "q-07",
+        "answer": "péng you",
+        "prompt": "朋友",
+        "group": "看字選拼音",
+        "detail": "朋讀第二聲；友在這個詞裏讀輕聲，不標聲調。",
+        "choices": [
+          "pèng you",
+          "péng yòu",
+          "péng you"
+        ]
+      },
+      {
+        "id": "q-08",
+        "answer": "tiān qì",
+        "prompt": "天氣",
+        "group": "看字選拼音",
+        "detail": "天讀第一聲，氣讀第四聲；先平後降。",
+        "choices": [
+          "tiān qǐ",
+          "tiān qì",
+          "tián qì"
+        ]
+      },
+      {
+        "id": "q-09",
+        "answer": "yùn dòng",
+        "prompt": "運動",
+        "group": "看字選拼音",
+        "detail": "運和動都讀第四聲，讀得短而下降。",
+        "choices": [
+          "yùn dòng",
+          "yún dòng",
+          "yùn dōng"
+        ]
+      },
+      {
+        "id": "q-10",
+        "answer": "shí jiān",
+        "prompt": "時間",
+        "group": "看字選拼音",
+        "detail": "時讀第二聲，間在這個詞裏讀第一聲。",
+        "choices": [
+          "shǐ jiān",
+          "shí jiàn",
+          "shí jiān"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs1",
+    "student": "archive-2",
+    "subject": "life",
+    "title": "健康與安全",
+    "date": "2026-12-11",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "用梘液洗手",
+        "prompt": "吃飯前應先做甚麼？",
+        "group": "生活常識",
+        "detail": "用梘液及清水洗手，可減少手上的病菌。",
+        "choices": [
+          "摸鞋底",
+          "玩泥沙",
+          "用梘液洗手"
+        ]
+      },
+      {
+        "id": "q-02",
+        "answer": "在安全位置等候",
+        "prompt": "過馬路看見行人紅燈，應怎樣做？",
+        "group": "生活常識",
+        "detail": "行人紅燈表示不可開始橫過馬路。",
+        "choices": [
+          "在車道上等",
+          "在安全位置等候",
+          "立即跑過馬路"
+        ]
+      },
+      {
+        "id": "q-03",
+        "answer": "清水",
+        "prompt": "口渴時，日常最合適喝甚麼？",
+        "group": "生活常識",
+        "detail": "清水能補充水分，不含添加糖。",
+        "choices": [
+          "清水",
+          "大量汽水",
+          "鹽水"
+        ]
+      },
+      {
+        "id": "q-04",
+        "answer": "合起並放好",
+        "prompt": "用完剪刀後應怎樣做？",
+        "group": "生活常識",
+        "detail": "收好尖銳物品可避免刺傷自己或別人。",
+        "choices": [
+          "拿着追逐",
+          "放在椅邊",
+          "合起並放好"
+        ]
+      },
+      {
+        "id": "q-05",
+        "answer": "早晚刷牙",
+        "prompt": "哪個習慣能保護牙齒？",
+        "group": "生活常識",
+        "detail": "早晚刷牙有助清除牙菌膜。",
+        "choices": [
+          "每天不停吃糖",
+          "早晚刷牙",
+          "不清潔牙齒"
+        ]
+      },
+      {
+        "id": "q-06",
+        "answer": "通知老師",
+        "prompt": "在校園發現破碎玻璃，應怎樣做？",
+        "group": "生活常識",
+        "detail": "先遠離危險，再請成人處理。",
+        "choices": [
+          "通知老師",
+          "徒手拾起",
+          "踢向同學"
+        ]
+      },
+      {
+        "id": "q-07",
+        "answer": "眼睛",
+        "prompt": "哪個身體部位幫助我們看東西？",
+        "group": "生活常識",
+        "detail": "眼睛接收光線，讓我們看見物件。",
+        "choices": [
+          "耳朵",
+          "鼻子",
+          "眼睛"
+        ]
+      },
+      {
+        "id": "q-08",
+        "answer": "用紙巾掩口鼻",
+        "prompt": "咳嗽時應怎樣做？",
+        "group": "生活常識",
+        "detail": "掩口鼻可減少飛沫散播，用後丟掉紙巾並洗手。",
+        "choices": [
+          "用手摸食物",
+          "用紙巾掩口鼻",
+          "向着別人咳"
+        ]
+      },
+      {
+        "id": "q-09",
+        "answer": "垃圾桶",
+        "prompt": "在公園應把垃圾放在哪裏？",
+        "group": "生活常識",
+        "detail": "妥善棄置垃圾能保持地方清潔。",
+        "choices": [
+          "垃圾桶",
+          "花槽",
+          "地上"
+        ]
+      },
+      {
+        "id": "q-10",
+        "answer": "適當休息",
+        "prompt": "玩耍後身體疲累，應怎樣做？",
+        "group": "生活常識",
+        "detail": "休息讓身體恢復精神。",
+        "choices": [
+          "繼續勉強奔跑",
+          "不讓自己睡覺",
+          "適當休息"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math3",
+    "student": "archive-1",
+    "subject": "math",
+    "title": "乘除與加減",
+    "date": "2026-12-10",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "42",
+        "prompt": "7 × 6 = ？",
+        "group": "乘除法",
+        "detail": "7組，每組6個，共有42個。",
+        "choices": [
+          "43",
+          "41",
+          "42"
+        ],
+        "speech": "七乘六等於多少？"
+      },
+      {
+        "id": "q-02",
+        "answer": "32",
+        "prompt": "8 × 4 = ？",
+        "group": "乘除法",
+        "detail": "8組，每組4個，共有32個。",
+        "choices": [
+          "31",
+          "32",
+          "33"
+        ],
+        "speech": "八乘四等於多少？"
+      },
+      {
+        "id": "q-03",
+        "answer": "45",
+        "prompt": "9 × 5 = ？",
+        "group": "乘除法",
+        "detail": "9組，每組5個，共有45個。",
+        "choices": [
+          "45",
+          "46",
+          "44"
+        ],
+        "speech": "九乘五等於多少？"
+      },
+      {
+        "id": "q-04",
+        "answer": "36",
+        "prompt": "6 × 6 = ？",
+        "group": "乘除法",
+        "detail": "6組，每組6個，共有36個。",
+        "choices": [
+          "37",
+          "35",
+          "36"
+        ],
+        "speech": "六乘六等於多少？"
+      },
+      {
+        "id": "q-05",
+        "answer": "8",
+        "prompt": "48 ÷ 6 = ？",
+        "group": "乘除法",
+        "detail": "把48平均分成6份，每份有8。",
+        "choices": [
+          "7",
+          "8",
+          "9"
+        ],
+        "speech": "四十八除以六等於多少？"
+      },
+      {
+        "id": "q-06",
+        "answer": "7",
+        "prompt": "63 ÷ 9 = ？",
+        "group": "乘除法",
+        "detail": "把63平均分成9份，每份有7。",
+        "choices": [
+          "7",
+          "8",
+          "6"
+        ],
+        "speech": "六十三除以九等於多少？"
+      },
+      {
+        "id": "q-07",
+        "answer": "9",
+        "prompt": "72 ÷ 8 = ？",
+        "group": "乘除法",
+        "detail": "把72平均分成8份，每份有9。",
+        "choices": [
+          "10",
+          "8",
+          "9"
+        ],
+        "speech": "七十二除以八等於多少？"
+      },
+      {
+        "id": "q-08",
+        "answer": "9",
+        "prompt": "54 ÷ 6 = ？",
+        "group": "乘除法",
+        "detail": "把54平均分成6份，每份有9。",
+        "choices": [
+          "8",
+          "9",
+          "10"
+        ],
+        "speech": "五十四除以六等於多少？"
+      },
+      {
+        "id": "q-09",
+        "answer": "63",
+        "prompt": "36 + 27 = ？",
+        "group": "加減法",
+        "detail": "把36和27合起來，共有63。",
+        "choices": [
+          "63",
+          "64",
+          "62"
+        ],
+        "speech": "三十六加二十七等於多少？"
+      },
+      {
+        "id": "q-10",
+        "answer": "47",
+        "prompt": "82 − 35 = ？",
+        "group": "加減法",
+        "detail": "由82拿走35，還有47。",
+        "choices": [
+          "48",
+          "46",
+          "47"
+        ],
+        "speech": "八十二減三十五等於多少？"
+      }
+    ]
+  },
+  {
+    "id": "zh1",
+    "student": "archive-2",
+    "subject": "zh",
+    "title": "生活詞語",
+    "date": "2026-12-09",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "天空",
+        "prompt": "抬頭看見的廣闊空間。",
+        "group": "生活詞語",
+        "detail": "首字上面兩橫，末字下面是工。"
+      },
+      {
+        "id": "q-02",
+        "answer": "白雲",
+        "prompt": "晴天上方常見的白色團塊。",
+        "group": "生活詞語",
+        "detail": "首字不要寫成日，末字上方是雨字頭。"
+      },
+      {
+        "id": "q-03",
+        "answer": "小鳥",
+        "prompt": "有羽毛、通常會飛的動物。",
+        "group": "生活詞語",
+        "detail": "末字下面有四點，留意尾部的鉤。"
+      },
+      {
+        "id": "q-04",
+        "answer": "花朵",
+        "prompt": "植物盛開時可供欣賞的部分。",
+        "group": "生活詞語",
+        "detail": "首字有草字頭，末字下方是木。"
+      },
+      {
+        "id": "q-05",
+        "answer": "朋友",
+        "prompt": "可以一起玩耍、互相幫忙的人。",
+        "group": "生活詞語",
+        "detail": "首字有兩個月，末字下面是又。"
+      },
+      {
+        "id": "q-06",
+        "answer": "老師",
+        "prompt": "在學校教導學生的人。",
+        "group": "生活詞語",
+        "detail": "首字下方有匕，末字右邊有巾。"
+      },
+      {
+        "id": "q-07",
+        "answer": "學校",
+        "prompt": "學生上課及學習的地方。",
+        "group": "生活詞語",
+        "detail": "首字下面是子，末字用木字旁。"
+      },
+      {
+        "id": "q-08",
+        "answer": "雨水",
+        "prompt": "雲中落下的小水滴。",
+        "group": "生活詞語",
+        "detail": "首字裏面有四點，末字留意左右兩邊。"
+      },
+      {
+        "id": "q-09",
+        "answer": "開心",
+        "prompt": "感到快樂的心情。",
+        "group": "生活詞語",
+        "detail": "首字外面是門，末字有臥鉤。"
+      },
+      {
+        "id": "q-10",
+        "answer": "回家",
+        "prompt": "返回與家人居住的地方。",
+        "group": "生活詞語",
+        "detail": "首字有大小兩個口，末字有寶蓋頭。"
+      }
+    ]
+  },
+  {
+    "id": "pu1",
+    "student": "archive-2",
+    "subject": "pu",
+    "title": "字音小練習",
+    "date": "2026-12-08",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "shān",
+        "prompt": "山",
+        "group": "看字選拼音",
+        "detail": "第一聲，聲音保持高而平。",
+        "choices": [
+          "shán",
+          "shǎn",
+          "shān"
+        ]
+      },
+      {
+        "id": "q-02",
+        "answer": "shuǐ",
+        "prompt": "水",
+        "group": "看字選拼音",
+        "detail": "第三聲，單讀時先降後升。",
+        "choices": [
+          "shuì",
+          "shuǐ",
+          "shuī"
+        ]
+      },
+      {
+        "id": "q-03",
+        "answer": "huǒ",
+        "prompt": "火",
+        "group": "看字選拼音",
+        "detail": "第三聲，單讀時先降後升。",
+        "choices": [
+          "huǒ",
+          "huō",
+          "huò"
+        ]
+      },
+      {
+        "id": "q-04",
+        "answer": "mù",
+        "prompt": "木",
+        "group": "看字選拼音",
+        "detail": "第四聲，聲音由高往下降。",
+        "choices": [
+          "mú",
+          "mǔ",
+          "mù"
+        ]
+      },
+      {
+        "id": "q-05",
+        "answer": "rén",
+        "prompt": "人",
+        "group": "看字選拼音",
+        "detail": "第二聲，聲音由低往上揚。",
+        "choices": [
+          "rèn",
+          "rén",
+          "rēn"
+        ]
+      },
+      {
+        "id": "q-06",
+        "answer": "rì",
+        "prompt": "日",
+        "group": "看字選拼音",
+        "detail": "第四聲，聲音迅速下降。",
+        "choices": [
+          "rì",
+          "rí",
+          "rǐ"
+        ]
+      },
+      {
+        "id": "q-07",
+        "answer": "yuè",
+        "prompt": "月",
+        "group": "看字選拼音",
+        "detail": "第四聲，聲音由高往下降。",
+        "choices": [
+          "yuē",
+          "yuě",
+          "yuè"
+        ]
+      },
+      {
+        "id": "q-08",
+        "answer": "tiān",
+        "prompt": "天",
+        "group": "看字選拼音",
+        "detail": "第一聲，聲音高而平穩。",
+        "choices": [
+          "tiǎn",
+          "tiān",
+          "tián"
+        ]
+      },
+      {
+        "id": "q-09",
+        "answer": "mén",
+        "prompt": "門",
+        "group": "看字選拼音",
+        "detail": "第二聲，聲音由低往上揚。",
+        "choices": [
+          "mén",
+          "mēn",
+          "mèn"
+        ]
+      },
+      {
+        "id": "q-10",
+        "answer": "shǒu",
+        "prompt": "手",
+        "group": "看字選拼音",
+        "detail": "第三聲，單讀時先降後升。",
+        "choices": [
+          "shōu",
+          "shòu",
+          "shǒu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gs3",
+    "student": "archive-1",
+    "subject": "science",
+    "title": "環境小探索",
+    "date": "2026-12-07",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "根",
+        "prompt": "植物主要用哪個部分吸收泥土中的水分？",
+        "group": "生活常識",
+        "detail": "根能吸收泥土中的水分及礦物質。",
+        "choices": [
+          "花瓣",
+          "果實",
+          "根"
+        ]
+      },
+      {
+        "id": "q-02",
+        "answer": "海豚",
+        "prompt": "哪種動物是哺乳類？",
+        "group": "生活常識",
+        "detail": "海豚用肺呼吸，幼兒喝母乳。",
+        "choices": [
+          "蝴蝶",
+          "海豚",
+          "鯊魚"
+        ]
+      },
+      {
+        "id": "q-03",
+        "answer": "自備可重用水樽",
+        "prompt": "如何減少使用即棄膠樽？",
+        "group": "生活常識",
+        "detail": "可重用水樽能減少即棄用品的消耗。",
+        "choices": [
+          "自備可重用水樽",
+          "每次買新膠樽",
+          "把膠樽丟進海裏"
+        ]
+      },
+      {
+        "id": "q-04",
+        "answer": "節省電力",
+        "prompt": "關掉不用的電燈主要有甚麼好處？",
+        "group": "生活常識",
+        "detail": "不需要照明時關燈可減少用電。",
+        "choices": [
+          "增加垃圾",
+          "浪費食水",
+          "節省電力"
+        ]
+      },
+      {
+        "id": "q-05",
+        "answer": "蒸發",
+        "prompt": "下雨後地上的水慢慢不見，主要是甚麼現象？",
+        "group": "生活常識",
+        "detail": "水變成水蒸氣進入空氣，稱為蒸發。",
+        "choices": [
+          "融化",
+          "蒸發",
+          "結冰"
+        ]
+      },
+      {
+        "id": "q-06",
+        "answer": "妥善處理垃圾",
+        "prompt": "哪種做法有助保護海洋？",
+        "group": "生活常識",
+        "detail": "垃圾和廢油會污染海水，應妥善處理。",
+        "choices": [
+          "妥善處理垃圾",
+          "把膠袋丟入海",
+          "把廢油倒進海"
+        ]
+      },
+      {
+        "id": "q-07",
+        "answer": "陽光",
+        "prompt": "食物鏈中的植物主要從哪裏取得製造養分所需的能量？",
+        "group": "生活常識",
+        "detail": "植物利用陽光的能量進行光合作用。",
+        "choices": [
+          "塑膠",
+          "石頭",
+          "陽光"
+        ]
+      },
+      {
+        "id": "q-08",
+        "answer": "乾淨舊報紙",
+        "prompt": "哪種物品較適合清潔後放入廢紙回收箱？",
+        "group": "生活常識",
+        "detail": "乾淨報紙可回收；受污染紙品通常不適合。",
+        "choices": [
+          "用過的紙巾",
+          "乾淨舊報紙",
+          "沾油紙盒"
+        ]
+      },
+      {
+        "id": "q-09",
+        "answer": "北極地區",
+        "prompt": "北極熊主要生活在哪個地區？",
+        "group": "生活常識",
+        "detail": "北極熊適應寒冷環境，主要生活於北極地區。",
+        "choices": [
+          "北極地區",
+          "南極地區",
+          "熱帶沙漠"
+        ]
+      },
+      {
+        "id": "q-10",
+        "answer": "盡快進入安全建築物",
+        "prompt": "雷暴時在戶外應怎樣做？",
+        "group": "生活常識",
+        "detail": "應到安全的室內地方，避免空曠地及孤立大樹。",
+        "choices": [
+          "躲在孤立大樹下",
+          "繼續在空地踢球",
+          "盡快進入安全建築物"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en3b",
+    "student": "archive-1",
+    "subject": "en",
+    "title": "動物與反義詞",
+    "date": "2026-12-02",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "grasslands",
+        "prompt": "大片草地（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "grass·lands"
+      },
+      {
+        "id": "q-02",
+        "answer": "roam",
+        "prompt": "四處隨意走動",
+        "group": "第三單元：動物與棲地",
+        "detail": "roam"
+      },
+      {
+        "id": "q-03",
+        "answer": "lions",
+        "prompt": "獅子（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "li·ons"
+      },
+      {
+        "id": "q-04",
+        "answer": "zebras",
+        "prompt": "有黑白條紋的斑馬（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "ze·bras"
+      },
+      {
+        "id": "q-05",
+        "answer": "giraffes",
+        "prompt": "長頸鹿（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "gi·raffes"
+      },
+      {
+        "id": "q-06",
+        "answer": "deer",
+        "prompt": "鹿",
+        "group": "第三單元：動物與棲地",
+        "detail": "deer"
+      },
+      {
+        "id": "q-07",
+        "answer": "grasses",
+        "prompt": "草類（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "grass·es"
+      },
+      {
+        "id": "q-08",
+        "answer": "leaves",
+        "prompt": "葉片（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "leaves"
+      },
+      {
+        "id": "q-09",
+        "answer": "oceans",
+        "prompt": "大洋（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "o·ceans"
+      },
+      {
+        "id": "q-10",
+        "answer": "whales",
+        "prompt": "鯨（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "whales"
+      },
+      {
+        "id": "q-11",
+        "answer": "dolphins",
+        "prompt": "海豚（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "dol·phins"
+      },
+      {
+        "id": "q-12",
+        "answer": "colourful",
+        "prompt": "有許多鮮明顏色的",
+        "group": "第三單元：動物與棲地",
+        "detail": "col·our·ful"
+      },
+      {
+        "id": "q-13",
+        "answer": "sharks",
+        "prompt": "鯊魚（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "sharks"
+      },
+      {
+        "id": "q-14",
+        "answer": "seals",
+        "prompt": "海豹（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "seals"
+      },
+      {
+        "id": "q-15",
+        "answer": "octopus",
+        "prompt": "章魚",
+        "group": "第三單元：動物與棲地",
+        "detail": "oc·to·pus"
+      },
+      {
+        "id": "q-16",
+        "answer": "hunting",
+        "prompt": "正在捕獵",
+        "group": "第三單元：動物與棲地",
+        "detail": "hunt·ing"
+      },
+      {
+        "id": "q-17",
+        "answer": "rainforests",
+        "prompt": "熱帶雨林（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "rain·for·ests"
+      },
+      {
+        "id": "q-18",
+        "answer": "orang-utans",
+        "prompt": "紅毛猩猩（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "o·rang-u·tans"
+      },
+      {
+        "id": "q-19",
+        "answer": "parrots",
+        "prompt": "鸚鵡（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "par·rots"
+      },
+      {
+        "id": "q-20",
+        "answer": "insects",
+        "prompt": "昆蟲（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "in·sects"
+      },
+      {
+        "id": "q-21",
+        "answer": "munch",
+        "prompt": "大口咀嚼",
+        "group": "第三單元：動物與棲地",
+        "detail": "munch"
+      },
+      {
+        "id": "q-22",
+        "answer": "butterflies",
+        "prompt": "蝴蝶（複數）",
+        "group": "第三單元：動物與棲地",
+        "detail": "but·ter·flies"
+      },
+      {
+        "id": "q-23",
+        "answer": "sea",
+        "prompt": "海",
+        "group": "第三單元：動物與棲地",
+        "detail": "sea"
+      },
+      {
+        "id": "q-24",
+        "answer": "land",
+        "prompt": "陸地",
+        "group": "第三單元：動物與棲地",
+        "detail": "land"
+      },
+      {
+        "id": "q-25",
+        "answer": "strong",
+        "prompt": "有力量的",
+        "group": "反義詞練習",
+        "detail": "strong"
+      },
+      {
+        "id": "q-26",
+        "answer": "weak",
+        "prompt": "缺乏力量的",
+        "group": "反義詞練習",
+        "detail": "weak"
+      },
+      {
+        "id": "q-27",
+        "answer": "warm",
+        "prompt": "暖和的",
+        "group": "反義詞練習",
+        "detail": "warm"
+      },
+      {
+        "id": "q-28",
+        "answer": "cold",
+        "prompt": "冷的",
+        "group": "反義詞練習",
+        "detail": "cold"
+      },
+      {
+        "id": "q-29",
+        "answer": "wet",
+        "prompt": "潮濕的",
+        "group": "反義詞練習",
+        "detail": "wet"
+      },
+      {
+        "id": "q-30",
+        "answer": "black",
+        "prompt": "黑色的",
+        "group": "反義詞練習",
+        "detail": "black"
+      },
+      {
+        "id": "q-31",
+        "answer": "fine",
+        "prompt": "天氣晴好的",
+        "group": "反義詞練習",
+        "detail": "fine"
+      },
+      {
+        "id": "q-32",
+        "answer": "slow",
+        "prompt": "速度低的",
+        "group": "反義詞練習",
+        "detail": "slow"
+      },
+      {
+        "id": "q-33",
+        "answer": "under",
+        "prompt": "在某物下面",
+        "group": "反義詞練習",
+        "detail": "un·der"
+      },
+      {
+        "id": "q-34",
+        "answer": "pull",
+        "prompt": "把東西拉近",
+        "group": "反義詞練習",
+        "detail": "pull"
+      },
+      {
+        "id": "q-35",
+        "answer": "fast",
+        "prompt": "速度高的",
+        "group": "反義詞練習",
+        "detail": "fast"
+      },
+      {
+        "id": "q-36",
+        "answer": "over",
+        "prompt": "在某物上方",
+        "group": "反義詞練習",
+        "detail": "o·ver"
+      },
+      {
+        "id": "q-37",
+        "answer": "tall",
+        "prompt": "身形高的",
+        "group": "反義詞練習",
+        "detail": "tall"
+      },
+      {
+        "id": "q-38",
+        "answer": "thick",
+        "prompt": "厚的",
+        "group": "反義詞練習",
+        "detail": "thick"
+      },
+      {
+        "id": "q-39",
+        "answer": "sad",
+        "prompt": "難過的",
+        "group": "反義詞練習",
+        "detail": "sad"
+      },
+      {
+        "id": "q-40",
+        "answer": "open",
+        "prompt": "打開的",
+        "group": "反義詞練習",
+        "detail": "o·pen"
+      },
+      {
+        "id": "q-41",
+        "answer": "cheap",
+        "prompt": "價錢低的",
+        "group": "反義詞練習",
+        "detail": "cheap"
+      },
+      {
+        "id": "q-42",
+        "answer": "far",
+        "prompt": "距離遠的",
+        "group": "反義詞練習",
+        "detail": "far"
+      },
+      {
+        "id": "q-43",
+        "answer": "asleep",
+        "prompt": "已入睡的",
+        "group": "反義詞練習",
+        "detail": "a·sleep"
+      },
+      {
+        "id": "q-44",
+        "answer": "never",
+        "prompt": "從來沒有",
+        "group": "反義詞練習",
+        "detail": "nev·er"
+      },
+      {
+        "id": "q-45",
+        "answer": "awake",
+        "prompt": "沒有睡着的",
+        "group": "反義詞練習",
+        "detail": "a·wake"
+      },
+      {
+        "id": "q-46",
+        "answer": "donkey",
+        "prompt": "驢子",
+        "group": "故事詞語",
+        "detail": "don·key"
+      },
+      {
+        "id": "q-47",
+        "answer": "mistress",
+        "prompt": "女主人",
+        "group": "故事詞語",
+        "detail": "mis·tress"
+      },
+      {
+        "id": "q-48",
+        "answer": "street",
+        "prompt": "街",
+        "group": "故事詞語",
+        "detail": "street"
+      },
+      {
+        "id": "q-49",
+        "answer": "brayed",
+        "prompt": "驢子曾發出叫聲",
+        "group": "故事詞語",
+        "detail": "brayed"
+      },
+      {
+        "id": "q-50",
+        "answer": "skinny",
+        "prompt": "十分瘦的",
+        "group": "故事詞語",
+        "detail": "skin·ny"
+      },
+      {
+        "id": "q-51",
+        "answer": "bundle",
+        "prompt": "綁在一起的一捆東西",
+        "group": "故事詞語",
+        "detail": "bun·dle"
+      },
+      {
+        "id": "q-52",
+        "answer": "hunt",
+        "prompt": "捕獵",
+        "group": "故事詞語",
+        "detail": "hunt"
+      }
+    ]
+  },
+  {
+    "id": "en1",
+    "student": "archive-2",
+    "subject": "en",
+    "title": "人物與家居",
+    "date": "2026-12-01",
+    "items": [
+      {
+        "id": "q-01",
+        "answer": "people",
+        "prompt": "人們",
+        "group": "工作紙：名詞",
+        "detail": "peo·ple"
+      },
+      {
+        "id": "q-02",
+        "answer": "mother",
+        "prompt": "母親",
+        "group": "工作紙：名詞",
+        "detail": "moth·er"
+      },
+      {
+        "id": "q-03",
+        "answer": "students",
+        "prompt": "正在求學的人（複數）",
+        "group": "工作紙：名詞",
+        "detail": "stu·dents"
+      },
+      {
+        "id": "q-04",
+        "answer": "animals",
+        "prompt": "動物（複數）",
+        "group": "工作紙：名詞",
+        "detail": "an·i·mals"
+      },
+      {
+        "id": "q-05",
+        "answer": "birds",
+        "prompt": "鳥類（複數）",
+        "group": "工作紙：名詞",
+        "detail": "birds"
+      },
+      {
+        "id": "q-06",
+        "answer": "dogs",
+        "prompt": "狗（複數）",
+        "group": "工作紙：名詞",
+        "detail": "dogs"
+      },
+      {
+        "id": "q-07",
+        "answer": "places",
+        "prompt": "地點（複數）",
+        "group": "工作紙：名詞",
+        "detail": "plac·es"
+      },
+      {
+        "id": "q-08",
+        "answer": "home",
+        "prompt": "家",
+        "group": "工作紙：名詞",
+        "detail": "home"
+      },
+      {
+        "id": "q-09",
+        "answer": "restaurants",
+        "prompt": "供人付費用餐的地方（複數）",
+        "group": "工作紙：名詞",
+        "detail": "res·tau·rants"
+      },
+      {
+        "id": "q-10",
+        "answer": "things",
+        "prompt": "東西（複數）",
+        "group": "工作紙：名詞",
+        "detail": "things"
+      },
+      {
+        "id": "q-11",
+        "answer": "eggs",
+        "prompt": "蛋（複數）",
+        "group": "工作紙：名詞",
+        "detail": "eggs"
+      },
+      {
+        "id": "q-12",
+        "answer": "pencils",
+        "prompt": "鉛筆（複數）",
+        "group": "工作紙：名詞",
+        "detail": "pen·cils"
+      },
+      {
+        "id": "q-13",
+        "answer": "chairs",
+        "prompt": "椅子（複數）",
+        "group": "工作紙：名詞",
+        "detail": "chairs"
+      },
+      {
+        "id": "q-14",
+        "answer": "potato chips",
+        "prompt": "薄脆薯片",
+        "group": "工作紙：名詞",
+        "detail": "po·ta·to chips"
+      },
+      {
+        "id": "q-15",
+        "answer": "tomatoes",
+        "prompt": "番茄（複數）",
+        "group": "工作紙：名詞",
+        "detail": "to·ma·toes"
+      },
+      {
+        "id": "q-16",
+        "answer": "carrots",
+        "prompt": "紅蘿蔔（複數）",
+        "group": "工作紙：名詞",
+        "detail": "car·rots"
+      },
+      {
+        "id": "q-17",
+        "answer": "robot",
+        "prompt": "機械人",
+        "group": "工作紙：名詞",
+        "detail": "ro·bot"
+      },
+      {
+        "id": "q-18",
+        "answer": "father",
+        "prompt": "父親",
+        "group": "工作紙：名詞",
+        "detail": "fa·ther"
+      },
+      {
+        "id": "q-19",
+        "answer": "doctor",
+        "prompt": "替病人診治的人",
+        "group": "工作紙：名詞",
+        "detail": "doc·tor"
+      },
+      {
+        "id": "q-20",
+        "answer": "classroom",
+        "prompt": "上課的房間",
+        "group": "工作紙：名詞",
+        "detail": "class·room"
+      },
+      {
+        "id": "q-21",
+        "answer": "cola",
+        "prompt": "可樂",
+        "group": "工作紙：名詞",
+        "detail": "co·la"
+      },
+      {
+        "id": "q-22",
+        "answer": "sweets",
+        "prompt": "糖果（複數）",
+        "group": "工作紙：名詞",
+        "detail": "sweets"
+      },
+      {
+        "id": "q-23",
+        "answer": "children",
+        "prompt": "兒童（複數）",
+        "group": "工作紙：名詞",
+        "detail": "chil·dren"
+      },
+      {
+        "id": "q-24",
+        "answer": "live",
+        "prompt": "居住",
+        "group": "第四單元：我的家",
+        "detail": "live"
+      },
+      {
+        "id": "q-25",
+        "answer": "flat",
+        "prompt": "住宅單位",
+        "group": "第四單元：我的家",
+        "detail": "flat"
+      },
+      {
+        "id": "q-26",
+        "answer": "house",
+        "prompt": "房屋",
+        "group": "第四單元：我的家",
+        "detail": "house"
+      },
+      {
+        "id": "q-27",
+        "answer": "sleep",
+        "prompt": "睡覺",
+        "group": "第四單元：我的家",
+        "detail": "sleep"
+      },
+      {
+        "id": "q-28",
+        "answer": "bedroom",
+        "prompt": "供人睡覺的房間",
+        "group": "第四單元：我的家",
+        "detail": "bed·room"
+      },
+      {
+        "id": "q-29",
+        "answer": "bed",
+        "prompt": "床",
+        "group": "第四單元：我的家",
+        "detail": "bed"
+      },
+      {
+        "id": "q-30",
+        "answer": "eat",
+        "prompt": "吃",
+        "group": "第四單元：我的家",
+        "detail": "eat"
+      },
+      {
+        "id": "q-31",
+        "answer": "kitchen",
+        "prompt": "煮食的房間",
+        "group": "第四單元：我的家",
+        "detail": "kit·chen"
+      },
+      {
+        "id": "q-32",
+        "answer": "spoon",
+        "prompt": "匙羹",
+        "group": "第四單元：我的家",
+        "detail": "spoon"
+      },
+      {
+        "id": "q-33",
+        "answer": "play",
+        "prompt": "玩耍",
+        "group": "第四單元：我的家",
+        "detail": "play"
+      },
+      {
+        "id": "q-34",
+        "answer": "garden",
+        "prompt": "種植花草的園地",
+        "group": "第四單元：我的家",
+        "detail": "gar·den"
+      },
+      {
+        "id": "q-35",
+        "answer": "ball",
+        "prompt": "球",
+        "group": "第四單元：我的家",
+        "detail": "ball"
+      }
+    ]
+  },
+  {
+    "id": "humanities3",
+    "student": "archive-1",
+    "subject": "humanities",
+    "title": "社區小足跡",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "humanities3-1",
+        "prompt": "小美想寄一封信給朋友，可以到哪裏辦理？",
+        "answer": "郵政局",
+        "group": "社區小足跡",
+        "detail": "郵政局提供寄信和寄包裹等服務。",
+        "choices": [
+          "郵政局",
+          "消防局",
+          "體育館"
+        ]
+      },
+      {
+        "id": "humanities3-2",
+        "prompt": "地圖上的圖例有甚麼用途？",
+        "answer": "解釋符號的意思",
+        "group": "社區小足跡",
+        "detail": "先看圖例，便知道不同的圖案代表甚麼設施。",
+        "choices": [
+          "解釋符號的意思",
+          "預告明天天氣",
+          "記錄自己的身高"
+        ]
+      },
+      {
+        "id": "humanities3-3",
+        "prompt": "面向北方時，你的右手邊是哪個方向？",
+        "answer": "東方",
+        "group": "社區小足跡",
+        "detail": "在上北下南的地圖上，東在右，西在左。",
+        "choices": [
+          "東方",
+          "西方",
+          "南方"
+        ]
+      },
+      {
+        "id": "humanities3-4",
+        "prompt": "想知道學校附近五十年前的街道樣貌，應先找哪種資料？",
+        "answer": "當年的街道照片",
+        "group": "社區小足跡",
+        "detail": "有日期和地點的舊照片，可以和今天的景物作比較。",
+        "choices": [
+          "當年的街道照片",
+          "今天的餐牌",
+          "明年的校曆"
+        ]
+      },
+      {
+        "id": "humanities3-5",
+        "prompt": "在車站排隊等車時，哪種做法最能照顧其他人？",
+        "answer": "讓乘客先下車",
+        "group": "社區小足跡",
+        "detail": "先讓車上的乘客下車，出入口就會暢通。",
+        "choices": [
+          "讓乘客先下車",
+          "站在車門中央",
+          "推開前面的人"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "music1",
+    "student": "archive-2",
+    "subject": "music",
+    "title": "聽見節拍",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "music1-1",
+        "prompt": "老師請你跟着穩定的拍子拍手，應怎樣做？",
+        "answer": "每一下相隔一樣久",
+        "group": "聽見節拍",
+        "detail": "平均地拍手，像時鐘的滴答聲，便能感受穩定的拍子。",
+        "choices": [
+          "每一下相隔一樣久",
+          "愈拍愈快",
+          "想拍才拍"
+        ]
+      },
+      {
+        "id": "music1-2",
+        "prompt": "哪一種樂器主要用鼓棍敲打鼓面發聲？",
+        "answer": "小鼓",
+        "group": "聽見節拍",
+        "detail": "鼓面受敲擊後震動，便會發出聲音。",
+        "choices": [
+          "小鼓",
+          "長笛",
+          "小提琴"
+        ]
+      },
+      {
+        "id": "music1-3",
+        "prompt": "哪一個聲音通常較輕？",
+        "answer": "耳邊的悄悄話",
+        "group": "聽見節拍",
+        "detail": "聲音有強弱，說悄悄話時通常很輕。",
+        "choices": [
+          "耳邊的悄悄話",
+          "打雷聲",
+          "大鼓聲"
+        ]
+      },
+      {
+        "id": "music1-4",
+        "prompt": "唱歌時遇上休止符，該怎樣做？",
+        "answer": "按指定拍數不唱",
+        "group": "聽見節拍",
+        "detail": "休止符表示暫停發聲，心裏仍要數拍子。",
+        "choices": [
+          "按指定拍數不唱",
+          "立刻唱快一點",
+          "把聲音放大"
+        ]
+      },
+      {
+        "id": "music1-5",
+        "prompt": "同一首歌唱得比剛才快，最明顯改變了甚麼？",
+        "answer": "速度",
+        "group": "聽見節拍",
+        "detail": "速度指音樂進行得快或慢。",
+        "choices": [
+          "速度",
+          "歌詞的意思",
+          "歌名"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "art1",
+    "student": "archive-2",
+    "subject": "art",
+    "title": "顏色與線條",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "art1-1",
+        "prompt": "把紅色和黃色水彩混合，通常會得到甚麼顏色？",
+        "answer": "橙色",
+        "group": "顏色與線條",
+        "detail": "紅和黃混合會變成橙色。兩種顏料的分量會影響色調。",
+        "choices": [
+          "橙色",
+          "綠色",
+          "紫色"
+        ]
+      },
+      {
+        "id": "art1-2",
+        "prompt": "畫一個圓形的氣球，哪種線最合適畫出外邊？",
+        "answer": "曲線",
+        "group": "顏色與線條",
+        "detail": "把曲線首尾連起來，就可以畫出圓圓的輪廓。",
+        "choices": [
+          "曲線",
+          "一條直線",
+          "一個點"
+        ]
+      },
+      {
+        "id": "art1-3",
+        "prompt": "想讓藍色的廣告彩變淺，可以加入哪一種顏料？",
+        "answer": "白色",
+        "group": "顏色與線條",
+        "detail": "少量逐次加入白色，較容易控制顏色的深淺。",
+        "choices": [
+          "白色",
+          "黑色",
+          "深啡色"
+        ]
+      },
+      {
+        "id": "art1-4",
+        "prompt": "用紙片拼貼前，怎樣做可以試試不同的構圖？",
+        "answer": "先擺放再黏貼",
+        "group": "顏色與線條",
+        "detail": "先移動紙片，看看哪個位置和大小最合適。",
+        "choices": [
+          "先擺放再黏貼",
+          "先把紙片全部黏好",
+          "把紙片浸在水中"
+        ]
+      },
+      {
+        "id": "art1-5",
+        "prompt": "哪一組圖案用了重複排列？",
+        "answer": "圓、方、圓、方",
+        "group": "顏色與線條",
+        "detail": "圓形和方形組成一個單位，順序重複兩次。",
+        "choices": [
+          "圓、方、圓、方",
+          "圓、方、星、月",
+          "只有一個圓"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pe1",
+    "student": "archive-2",
+    "subject": "pe",
+    "title": "一起動起來",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "pe1-1",
+        "prompt": "上體育課前，哪一項準備最合適？",
+        "answer": "綁好鞋帶",
+        "group": "一起動起來",
+        "detail": "鞋帶鬆開容易絆倒自己。",
+        "choices": [
+          "綁好鞋帶",
+          "穿上拖鞋",
+          "把鞋帶解開"
+        ]
+      },
+      {
+        "id": "pe1-2",
+        "prompt": "跑步前應先做甚麼？",
+        "answer": "跟老師做熱身",
+        "group": "一起動起來",
+        "detail": "循序漸進地活動身體，為接下來的運動作準備。",
+        "choices": [
+          "跟老師做熱身",
+          "立即全速衝刺",
+          "坐着不動"
+        ]
+      },
+      {
+        "id": "pe1-3",
+        "prompt": "接球時，眼睛應看着哪裏？",
+        "answer": "飛來的球",
+        "group": "一起動起來",
+        "detail": "看着球的方向，雙手才容易對準來球。",
+        "choices": [
+          "飛來的球",
+          "自己的鞋子",
+          "身後的牆"
+        ]
+      },
+      {
+        "id": "pe1-4",
+        "prompt": "跟同學一起揮動手臂時，怎樣做較安全？",
+        "answer": "先留出足夠空間",
+        "group": "一起動起來",
+        "detail": "伸展時要留意身旁的人和物件。",
+        "choices": [
+          "先留出足夠空間",
+          "站得愈近愈好",
+          "閉上眼睛跑"
+        ]
+      },
+      {
+        "id": "pe1-5",
+        "prompt": "同學在接力賽中掉了接力棒，你可以怎樣做？",
+        "answer": "為他打氣",
+        "group": "一起動起來",
+        "detail": "互相鼓勵是團隊合作的一部分。",
+        "choices": [
+          "為他打氣",
+          "取笑他",
+          "擋住他的路"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bible3",
+    "student": "archive-1",
+    "subject": "bible",
+    "title": "聖經故事與關愛",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "bible3-1",
+        "prompt": "在好撒瑪利亞人的比喻中，路旁那個人遇到甚麼困難？",
+        "answer": "被強盜打傷",
+        "group": "聖經故事與關愛",
+        "detail": "路加福音十章記述一名旅客途中受傷，需要別人的幫助。",
+        "choices": [
+          "被強盜打傷",
+          "忘記帶書",
+          "找不到羊群"
+        ]
+      },
+      {
+        "id": "bible3-2",
+        "prompt": "好撒瑪利亞人看見受傷的旅客後，做了甚麼？",
+        "answer": "照顧他的傷口",
+        "group": "聖經故事與關愛",
+        "detail": "他包紮旅客的傷口，又送他到旅店。",
+        "choices": [
+          "照顧他的傷口",
+          "繞路離開",
+          "責怪他走得慢"
+        ]
+      },
+      {
+        "id": "bible3-3",
+        "prompt": "迷羊的比喻中，牧人去尋找甚麼？",
+        "answer": "一隻失去的羊",
+        "group": "聖經故事與關愛",
+        "detail": "路加福音十五章用尋找迷羊的故事說明每一隻羊都受到重視。",
+        "choices": [
+          "一隻失去的羊",
+          "一隻飛走的鴿子",
+          "一條小魚"
+        ]
+      },
+      {
+        "id": "bible3-4",
+        "prompt": "在挪亞方舟的故事裏，洪水過後，甚麼成為立約的記號？",
+        "answer": "彩虹",
+        "group": "聖經故事與關愛",
+        "detail": "創世記九章記載雲中的虹是立約的記號。",
+        "choices": [
+          "彩虹",
+          "沙漠",
+          "高塔"
+        ]
+      },
+      {
+        "id": "bible3-5",
+        "prompt": "班上有新同學獨自坐着，哪個行動最能表達愛鄰舍？",
+        "answer": "邀請他一起玩",
+        "group": "聖經故事與關愛",
+        "detail": "主動關心身邊的人，能讓對方感受到接納。",
+        "choices": [
+          "邀請他一起玩",
+          "故意不理他",
+          "取笑他的口音"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tech3",
+    "student": "archive-1",
+    "subject": "tech",
+    "title": "指令與數碼生活",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "tech3-1",
+        "prompt": "要把文字輸入電腦，可以使用哪一種工具？",
+        "answer": "鍵盤",
+        "group": "指令與數碼生活",
+        "detail": "鍵盤是輸入裝置，喇叭和投影機則用來輸出聲音或影像。",
+        "choices": [
+          "鍵盤",
+          "喇叭",
+          "投影機"
+        ]
+      },
+      {
+        "id": "tech3-2",
+        "prompt": "小機械人面向前方，連續向前走兩步，再退一步。它在起點的哪裏？",
+        "answer": "前面一步",
+        "group": "指令與數碼生活",
+        "detail": "向前兩步再退一步，合起來就是向前一步。",
+        "choices": [
+          "前面一步",
+          "後面一步",
+          "原來的位置"
+        ]
+      },
+      {
+        "id": "tech3-3",
+        "prompt": "畫完電子賀卡後，怎樣做才方便明天繼續修改？",
+        "answer": "儲存可編輯的檔案",
+        "group": "指令與數碼生活",
+        "detail": "保留可編輯的檔案，並用容易辨認的檔名。",
+        "choices": [
+          "儲存可編輯的檔案",
+          "關機而不儲存",
+          "只記下檔案名稱"
+        ]
+      },
+      {
+        "id": "tech3-4",
+        "prompt": "想讓小機械人連續跳五次，可以用哪個指令？",
+        "answer": "重複五次：跳一下",
+        "group": "指令與數碼生活",
+        "detail": "重複指令能把相同動作按指定次數執行。",
+        "choices": [
+          "重複五次：跳一下",
+          "停止",
+          "轉身一次"
+        ]
+      },
+      {
+        "id": "tech3-5",
+        "prompt": "同學想把有你樣貌的合照放到網上，應先做甚麼？",
+        "answer": "先徵得相中各人及家長同意",
+        "group": "指令與數碼生活",
+        "detail": "相片涉及私隱，分享前應先取得同意，並避免公開個人資料。",
+        "choices": [
+          "先徵得相中各人及家長同意",
+          "立即公開分享",
+          "加上所有人的住址"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "library3",
+    "student": "archive-1",
+    "subject": "library",
+    "title": "圖書館尋寶",
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "library3-1",
+        "prompt": "想在一本書裏找到介紹海豚的章節，可以先看哪裏？",
+        "answer": "目錄",
+        "group": "圖書館尋寶",
+        "detail": "目錄通常列出章節名稱和起始頁碼。",
+        "choices": [
+          "目錄",
+          "書價",
+          "封底條碼"
+        ]
+      },
+      {
+        "id": "library3-2",
+        "prompt": "圖書館書脊上的索書號有甚麼用途？",
+        "answer": "幫助在書架找書",
+        "group": "圖書館尋寶",
+        "detail": "圖書通常按索書號排列，找書時可對照書架標示。",
+        "choices": [
+          "幫助在書架找書",
+          "表示書本售價",
+          "顯示讀者姓名"
+        ]
+      },
+      {
+        "id": "library3-3",
+        "prompt": "想知道一本故事書是誰寫的，應看哪項資料？",
+        "answer": "作者",
+        "group": "圖書館尋寶",
+        "detail": "作者負責創作文字，繪者則負責圖畫。",
+        "choices": [
+          "作者",
+          "印刷日期",
+          "總頁數"
+        ]
+      },
+      {
+        "id": "library3-4",
+        "prompt": "借來的書還未讀完，但快到期了，應怎樣做？",
+        "answer": "查詢能否續借",
+        "group": "圖書館尋寶",
+        "detail": "按圖書館規則續借或準時還書，其他人也有機會閱讀。",
+        "choices": [
+          "查詢能否續借",
+          "一直留下不還",
+          "把書送給同學"
+        ]
+      },
+      {
+        "id": "library3-5",
+        "prompt": "閱讀時想記下看到哪一頁，哪種方法最能保護書本？",
+        "answer": "放入書籤",
+        "group": "圖書館尋寶",
+        "detail": "書籤不會在書頁留下摺痕或筆跡。",
+        "choices": [
+          "放入書籤",
+          "摺起書角",
+          "用原子筆畫線"
+        ]
+      }
+    ]
+  }
+]
