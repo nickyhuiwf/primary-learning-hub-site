@@ -1,6 +1,6 @@
 {
   "routes": [
-    { "path": "/", "title": "練習首頁" },
+    { "path": "/", "title": "練習" },
     { "path": "/favorites", "title": "我的收藏" },
     { "path": "/progress", "title": "學習紀錄" },
     { "path": "/school", "title": "校曆及時間表" },
